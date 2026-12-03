@@ -1,0 +1,3 @@
+Aquí van los 4 CSV que genera etl/03_exportar_datos.py:
+  transito_sinadef.csv, onsv_siniestros.csv, onsv_personas.csv, transito_depto_mes.csv
+Súbanlos a GitHub junto con app.py: la app en la nube los lee desde esta carpeta.
