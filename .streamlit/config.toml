@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#f4f6fb"
+secondaryBackgroundColor = "#eef1f7"
+textColor = "#1e293b"
+borderColor = "#e3e8f2"
+
+[theme.sidebar]
+backgroundColor = "#0f1d3a"
+secondaryBackgroundColor = "#16284d"
+textColor = "#e6ecf7"
+borderColor = "#2b3f6b"
+
+[server]
+enableStaticServing = true
