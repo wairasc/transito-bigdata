@@ -1,3 +1,9 @@
-Aquí van los 4 CSV que genera etl/03_exportar_datos.py:
-  transito_sinadef.csv, onsv_siniestros.csv, onsv_personas.csv, transito_depto_mes.csv
-Súbanlos a GitHub junto con app.py: la app en la nube los lee desde esta carpeta.
+Archivos que lee la app (súbanlos a GitHub junto con app.py):
+
+  Generados por etl/03_exportar_datos.py:
+    transito_sinadef.csv, onsv_siniestros.csv, onsv_personas.csv
+  Incluido en el paquete:
+    peru_departamentos.geojson (límites departamentales para el mapa)
+
+transito_depto_mes.csv ya no es obligatorio: la app arma la tabla departamento x mes
+según los filtros que elija el usuario (pueden dejarlo, no estorba).
