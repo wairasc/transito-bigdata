@@ -477,6 +477,9 @@ if datos is None:
              "Ejecuten `python etl/03_exportar_datos.py` y suban la carpeta data/ a GitHub.")
     st.stop()
 sin, sie, per = datos["sinadef"], datos["siniestros"], datos["personas"]
+# Solo departamentos comparables con el ONSV: se excluyen las defunciones con domicilio en el
+# extranjero o sin departamento registrado (no tienen equivalente en el ONSV). Igual que vwTransitoDeptoMes.
+sin = sin[sin["Departamento"].isin(set(sie["Departamento"]))]
 ANIOS = sorted(int(a) for a in sie["Anio"].dropna().unique())
 DEPTOS = sorted(sie["Departamento"].unique())
 ZONAS = [z for z in ["URBANA", "RURAL"] if z in set(sie["Zona"])]
